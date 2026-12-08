@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MusyKitty</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #f6f6f8; color: #1c1c22; padding: 24px;
+  }
+  @media (prefers-color-scheme: dark) { body { background: #141419; color: #ececf1; } }
+  main { text-align: center; max-width: 520px; }
+  .avatar { font-size: 56px; }
+  h1 { font-size: 34px; margin: 14px 0 8px; letter-spacing: .5px; }
+  p.sub { opacity: .65; font-size: 15px; line-height: 1.7; }
+  .links { margin-top: 28px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .links a {
+    text-decoration: none; color: inherit; border: 1px solid rgba(128,128,140,.4);
+    padding: 9px 18px; border-radius: 999px; font-size: 14px;
+  }
+  .links a:hover { border-color: #f38020; color: #f38020; }
+  .domains { margin-top: 34px; font-size: 13px; opacity: .5; line-height: 2; }
+  footer { margin-top: 40px; font-size: 12px; opacity: .35; }
+</style>
+</head>
+<body>
+<main>
+  <div class="avatar">🐱</div>
+  <h1>MusyKitty</h1>
+  <p class="sub">你好，我是 MusyKitty。<br>这里是我的个人小站，折腾免费资源、代理与各种好玩的项目。</p>
+  <div class="links">
+    <a href="https://github.com/qxzs2021">GitHub</a>
+    <a href="mailto:me@musykitty.pvf.cc">给我写信</a>
+  </div>
+  <div class="domains">
+    musykitty.pvf.cc · musykitty.kz.ci · musykitty.xyz.ci<br>
+    邮箱：me@musykitty.pvf.cc
+  </div>
+  <footer>© 2026 MusyKitty</footer>
+</main>
+</body>
+</html>
